@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var quantidadeNumeros = Number(prompt("Informe a qunatidade de nº: "))
+        var n
+        var faixa1 = 0
+        var faixa2 = 0
+        var faixa3 = 0
+        var faixa4 = 0
+         
+        while(quantidadeNumeros>= 1){
+            n = Number(prompt("Informe um nº entre 0 e 100: "))
+
+            if(n >= 0 && n <=25){
+                faixa1 = faixa1 + 1
+            }
+            else if(n >= 26 && n <= 50){
+                faixa2 = faixa2 + 1
+            }
+            else if(n >= 51 && n <= 75){
+                faixa3 = faixa3 + 1
+            }
+            else if(n >= 76 && n <= 100){
+                faixa4 = faixa4 + 1 
+            }
+            else{
+                alert("Valor não está na faixa solicitada.")
+            }
+
+            quantidadeNumeros = quantidadeNumeros - 1
+        }
+        alert("Faixa 1:" + faixa1 + "                       Faixa 2: " + faixa2 + "                      Faixa 3: " + faixa3 + "                                  Faixa 4: " + faixa4 
+
+        )
+
+    </script>
+</body>
+</html>
